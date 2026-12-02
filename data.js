@@ -2,7 +2,7 @@ const countryData = [
   {
     "name": "USA",
     "flag": "\ud83c\uddfa\ud83c\uddf8",
-    "gffi": 11.36,
+    "gffi": 11.4,
     "status": "warning"
   },
   {
@@ -19,11 +19,11 @@ const countryData = [
   }
 ];
 
-const globalGFFI = 8.98;
-const trendPrediction = 7.25;
+const globalGFFI = 8.99;
+const trendPrediction = 7.23;
 const mlPrediction = 0;
 const lstmPrediction = 0;
 const stockSignal = 'SELL 📉';
-const confidence = 72.5;
-const updateDate = '01 Dec 2026';
-const updateTime = '01:34 AM';
+const confidence = 72.3;
+const updateDate = '02 Dec 2026';
+const updateTime = '01:48 AM';
