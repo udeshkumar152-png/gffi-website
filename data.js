@@ -26,4 +26,4 @@ const lstmPrediction = 0;
 const stockSignal = 'SELL 📉';
 const confidence = 65.1;
 const updateDate = '20 Dec 2026';
-const updateTime = '04:27 AM';
+const updateTime = '11:51 AM';
