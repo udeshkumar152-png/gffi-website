@@ -2,7 +2,7 @@ const countryData = [
   {
     "name": "USA",
     "flag": "\ud83c\uddfa\ud83c\uddf8",
-    "gffi": 11.0,
+    "gffi": 10.99,
     "status": "warning"
   },
   {
@@ -14,16 +14,16 @@ const countryData = [
   {
     "name": "Germany",
     "flag": "\ud83c\udde9\ud83c\uddea",
-    "gffi": 8.08,
+    "gffi": 8.1,
     "status": "moderate"
   }
 ];
 
-const globalGFFI = 8.31;
-const trendPrediction = 6.62;
+const globalGFFI = 8.32;
+const trendPrediction = 6.65;
 const mlPrediction = 0;
 const lstmPrediction = 0;
 const stockSignal = 'SELL 📉';
-const confidence = 66.2;
+const confidence = 66.5;
 const updateDate = '29 Dec 2026';
-const updateTime = '01:37 AM';
+const updateTime = '02:47 PM';
