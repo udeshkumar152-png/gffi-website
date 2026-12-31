@@ -8,7 +8,7 @@ const countryData = [
   {
     "name": "India",
     "flag": "\ud83c\uddee\ud83c\uddf3",
-    "gffi": 5.87,
+    "gffi": 5.98,
     "status": "moderate"
   },
   {
@@ -19,11 +19,11 @@ const countryData = [
   }
 ];
 
-const globalGFFI = 8.25;
+const globalGFFI = 8.29;
 const trendPrediction = 6.74;
 const mlPrediction = 0;
 const lstmPrediction = 0;
 const stockSignal = 'SELL 📉';
 const confidence = 67.4;
 const updateDate = '31 Dec 2026';
-const updateTime = '05:45 AM';
+const updateTime = '02:09 PM';
